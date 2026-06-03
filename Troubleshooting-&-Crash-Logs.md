@@ -1,23 +1,28 @@
-# Advanced Settings & Performance ⚙️
+# Troubleshooting & Crash Logs 🩺
 
-Customize how your game runs to get the best performance and frame rates on macOS.
+If you experience game crashes or launch failures, here is how to diagnose and resolve them.
 
-### 1. RAM Allocation
-By default, Minecraft is allocated a safe minimum amount of memory (typically 2GB or 4GB). If you run heavy modpacks or high-end shaders, you might need to allocate more:
-1. Open the **Instance Settings**.
-2. Locate the **RAM Allocation** slider.
-3. Set your desired value (e.g., `4096 MB` for lightweight modpacks, `8192 MB` for heavy modpacks).
-* **Important:** Do not allocate more than 75% of your Mac's total RAM, as the OS requires memory to run.
+### 1. Finding Crash Logs & Game Output
+If your game crashes, the crash report files contain critical information detailing what went wrong (usually a mod conflict or out-of-memory error).
 
-### 2. Automatic Java Management (JDK)
-Onyx completely automates Java installations so you don't have to manage them manually.
-* The launcher detects whether you are on **Apple Silicon (M1/M2/M3/M4)** or **Intel (x86_64)**.
-* It downloads the optimal architecture-specific **Eclipse Temurin JDK** matching your game version (e.g., Java 8 for older versions, Java 17/21 for modern versions).
-* Java runtimes are stored in `~/Library/Application Support/com.onyx.launcher/java/`.
+**To find the logs:**
+1. Open the folder of the crashing instance (via the **Show Instance Folder** button in the launcher settings).
+2. Open the `.minecraft` directory.
+3. Check the following folders:
+   * **`crash-reports/`**: Contains detailed reports with timestamps (e.g., `crash-2026-06-03_15.00.00-client.txt`).
+   * **`logs/latest.log`**: Contains the complete console output of the last launch session.
 
-### 3. Discord Rich Presence (RPC)
-Onyx integrates with Discord to show your friends what you are playing. It automatically displays:
-* The name of your active Minecraft instance.
-* Your current version (e.g., `Fabric 1.21.1`).
-* Your active session playtime.
-This integration is built-in and starts automatically if your Discord app is running on your Mac.
+### 2. Common Errors & Fixes
+
+#### A. The Game Crashes Immediately After Launch
+* **Cause 1: Mod Conflict.** You may have installed a mod that requires a different loader or has missing dependencies. Check the `logs/latest.log` for lines containing `Exception` or `Missing dependency`.
+* **Cause 2: Out of Memory.** The game ran out of allocated RAM. Increase the RAM slider in your instance settings.
+
+#### B. Java Download Failures
+* **Symptom:** The launcher gets stuck on "Downloading Java..." or returns a download error.
+* **Fix:** 
+  1. Close the launcher.
+  2. Open Finder, press `Cmd + Shift + G` and navigate to:
+     `~/Library/Application Support/com.onyx.launcher/`
+  3. Delete the `java` folder entirely.
+  4. Relaunch Onyx and try starting the instance again. It will trigger a fresh, clean Java download.
