@@ -1,24 +1,47 @@
-# Welcome to the Onyx Launcher Documentation! 🚀
+<div align="center">
 
-Onyx is a premium, lightweight, and native macOS launcher for Minecraft. It is designed to work seamlessly on both Apple Silicon (M1/M2/M3/M4...) and Intel-based Macs.
+<img src="https://raw.githubusercontent.com/deeppacketdev-hub/onyx-launcher/main/icon_128.png" width="96" alt="Onyx" />
 
-This official Wiki is a comprehensive resource to guide you through installation, account setup, mod management, and advanced troubleshooting.
+# Onyx Launcher Wiki
+
+**Everything you need to install, set up and get the most out of Onyx.**
+
+[⬇️ Download](https://github.com/deeppacketdev-hub/onyx-launcher/releases/latest) · [🌐 Website](https://onyxlauncher.xyz) · [🐞 Report a bug](https://github.com/deeppacketdev-hub/onyx-launcher/issues)
+
+<img src="https://raw.githubusercontent.com/deeppacketdev-hub/onyx-launcher/main/screenshots/macos/instances.webp" width="820" alt="Onyx main window" />
+
+</div>
 
 ---
 
-### 📖 Documentation Directory
+Onyx is a native Minecraft: Java Edition launcher for **macOS** and **Linux (beta)**. It keeps every version and modpack in its own instance, installs mods from Modrinth and CurseForge in a few clicks, downloads the right Java for you and lets you join your friends' worlds without port forwarding.
 
-#### 📦 [1. Installation & First Launch](Installation-Guide)
-* How to run the `.pkg` installer, handle macOS Gatekeeper verification, and complete the initial setup.
+## 🚀 Start here
 
-#### 👤 [2. Account & Skin Management](Account-Management)
-* Setting up official Microsoft (Xbox Live) accounts for multiplayer, offline local accounts, and customizing skins.
+| | Page | What you will learn |
+|:-:|---|---|
+| 📦 | [Installation](Installation) | Install Onyx on macOS or Linux and open it for the first time |
+| 🏁 | [Getting Started](Getting-Started) | First-run setup, your first instance and your first launch |
 
-#### 🧩 [3. Mod & Content Browser](Mod-&-Content-Browser)
-* How to search and install mods, resource packs, and shaders from Modrinth & CurseForge, and how to manage them.
+## 📖 Guides
 
-#### ⚙️ [4. Advanced Settings & Performance](Advanced-Settings-&-Performance)
-* Tuning RAM allocation, managing Java JDKs, configuring launch arguments, and Discord Rich Presence.
+| | Page | What you will learn |
+|:-:|---|---|
+| 🧱 | [Instances](Instances) | Versions, mod loaders, per-instance settings, export, import and upgrades |
+| 🧩 | [Mods and Content](Mods-and-Content) | Mods, modpacks, resource packs, shaders, worlds and data packs |
+| 👤 | [Accounts and Skins](Accounts-and-Skins) | Microsoft, Ely.by and offline accounts, the skin browser |
+| 🌍 | [Servers](Servers) | The server catalog and one-click joining |
+| 🤝 | [Friends and Multiplayer](Friends-and-Multiplayer) | Friends list and joining worlds without port forwarding |
+| 🗺️ | [Worlds and Screenshots](Worlds-and-Screenshots) | Backups, world settings and the screenshot gallery |
+| 🎨 | [Settings and Customization](Settings-and-Customization) | Themes, language, console, updates and beta features |
+| ☕ | [Java and Performance](Java-and-Performance) | Memory, JVM arguments and automatic Java |
 
-#### 🩺 [5. Troubleshooting & Crash Logs](Troubleshooting-&-Crash-Logs)
-* What to do if Minecraft crashes, where to find log files, and how to resolve common installation errors.
+## 🩺 Help
+
+| | Page | What you will learn |
+|:-:|---|---|
+| 📁 | [Files and Folders](Files-and-Folders) | Where Onyx keeps your instances, worlds and logs |
+| 🛠️ | [Troubleshooting](Troubleshooting) | Fixes for the most common problems and how to report a bug |
+
+> [!TIP]
+> Can't find what you need? [Open an issue](https://github.com/deeppacketdev-hub/onyx-launcher/issues) and describe your problem. Attach the game log if the game crashes.

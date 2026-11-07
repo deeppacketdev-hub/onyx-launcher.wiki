@@ -1,0 +1,1 @@
+<sub>Onyx Launcher · [Download](https://github.com/deeppacketdev-hub/onyx-launcher/releases/latest) · [Website](https://onyxlauncher.xyz) · [Issues](https://github.com/deeppacketdev-hub/onyx-launcher/issues) · Onyx is not an official Minecraft product and is not affiliated with Mojang or Microsoft.</sub>
