@@ -14,7 +14,7 @@
 
 ---
 
-Onyx is a native Minecraft: Java Edition launcher for **macOS** and **Linux (beta)**. It keeps every version and modpack in its own instance, installs mods from Modrinth and CurseForge in a few clicks, downloads the right Java for you and lets you join your friends' worlds without port forwarding.
+Onyx is a native Minecraft: Java Edition launcher for **macOS** and **Linux**. It keeps every version and modpack in its own instance, installs mods from Modrinth and CurseForge in a few clicks, downloads the right Java for you and lets you join your friends' worlds without port forwarding.
 
 ## 🚀 Start here
 
@@ -29,7 +29,7 @@ Onyx is a native Minecraft: Java Edition launcher for **macOS** and **Linux (bet
 |:-:|---|---|
 | 🧱 | [Instances](Instances) | Versions, mod loaders, per-instance settings, export, import and upgrades |
 | 🧩 | [Mods and Content](Mods-and-Content) | Mods, modpacks, resource packs, shaders, worlds and data packs |
-| 👤 | [Accounts and Skins](Accounts-and-Skins) | Microsoft, Ely.by and offline accounts, the skin browser |
+| 👤 | [Accounts and Wardrobe](Accounts-and-Skins) | Microsoft, Ely.by and offline accounts, skins, accessories and looks |
 | 🌍 | [Servers](Servers) | The server catalog and one-click joining |
 | 🤝 | [Friends and Multiplayer](Friends-and-Multiplayer) | Friends list and joining worlds without port forwarding |
 | 🗺️ | [Worlds and Screenshots](Worlds-and-Screenshots) | Backups, world settings and the screenshot gallery |

@@ -13,6 +13,10 @@ The **Servers** section is a hand-picked catalog of Minecraft servers, so you ca
 
 Open **Details** to see the description, screenshots, a player chart and **Copy address**.
 
+## My servers
+
+Click **+** to add your own server with a name, an address and a game version. Onyx shows whether it is up and how many players are on. If you set a game version, Onyx can create an instance for that server.
+
 ## Licence badges
 
 | Badge | Who can join |

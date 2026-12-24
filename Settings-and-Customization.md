@@ -5,13 +5,16 @@
 - **Theme** - **Automatic** (follows your system), **Dark**, **Light** or **Custom**.
 - **Custom theme editor** - pick your own background, accent and surface colors, with an optional gradient and its direction.
 - **Dynamic Background** - an animated background: **Aurora**, **Floating Orbs**, **Mesh Gradient** or **Waves**, with adjustable **Animation Speed**. Off by default.
+- **Liquid Glass** (macOS 26 and newer) - the system's glass design, on by default. Turn it off for the classic Onyx look.
+- **Sidebar** - drag sections into the order you like and hide the ones you don't use.
 - **Language** - English, Deutsch, Español, Français, Polski, Українська.
 
 ## Game and launching
 
 - **Show Console on Launch** - opens the **Console** window with the live game log every time you play. It has **Clear**, **Copy all** and **Stop Game**. Your sign-in tokens are hidden from the log, so it is safe to share.
 - **Default Game Window** - size, fullscreen and GUI scale for new instances.
-- **Download skin mod automatically** - adds CustomSkinLoader for offline skins. See [Accounts and Skins](Accounts-and-Skins#offline-skins-in-game).
+- **Download skin mod automatically** - adds CustomSkinLoader for offline skins. See [Accounts and Wardrobe](Accounts-and-Skins#offline-skins-in-game).
+- **Wardrobe layout** (macOS) - **Side by side**, or **Stage** with the library below your character.
 
 ## Picture-in-Picture
 
@@ -45,9 +48,8 @@ Onyx sends **anonymous usage statistics** to help improve the launcher. You can 
 
 ## Beta features
 
-These are experimental and off by default:
+Experimental and off by default:
 
-- **Native Liquid Glass** (macOS 26 and newer) - the system's newest glass look.
 - **Horizon** - an unofficial, open-source rewrite of Minecraft: Java Edition in Rust. It needs a Microsoft account that owns Java Edition and runs on Apple Silicon Macs and x86_64 Linux. Onyx downloads it, checks its signature and prepares the game resources from your own Minecraft files (this takes 1-3 minutes the first time).
 
 ---

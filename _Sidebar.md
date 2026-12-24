@@ -7,7 +7,7 @@
 **Guides**
 - [🧱 Instances](Instances)
 - [🧩 Mods and Content](Mods-and-Content)
-- [👤 Accounts and Skins](Accounts-and-Skins)
+- [👤 Accounts and Wardrobe](Accounts-and-Skins)
 - [🌍 Servers](Servers)
 - [🤝 Friends and Multiplayer](Friends-and-Multiplayer)
 - [🗺️ Worlds and Screenshots](Worlds-and-Screenshots)

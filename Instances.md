@@ -34,6 +34,7 @@ Right-click an instance and choose **Edit** to open **Instance Settings**:
 | **Duplicate** | Makes a full copy of the instance |
 | **Export** | Saves the instance as a ZIP file |
 | **Change Version** | Moves the instance to another Minecraft version |
+| **Add to Desktop** | Adds a desktop shortcut that starts the instance without opening the launcher window |
 | **Transfer Content** | Copies mods, shaders, packs and worlds to another instance |
 | **Open Folder / Mods / Shaders / Resource Packs / Screenshots** | Opens that folder in Finder or your file manager |
 | **Delete** | Moves the instance to the Trash |

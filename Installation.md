@@ -2,7 +2,7 @@
 
 Download the latest build from the [Releases page](https://github.com/deeppacketdev-hub/onyx-launcher/releases/latest). Java is not required: Onyx downloads the right version for you.
 
-| | macOS | Linux (beta) |
+| | macOS | Linux |
 |---|---|---|
 | **System** | macOS 14 Sonoma or newer | 64-bit distribution with glibc 2.35+ and WebKitGTK 4.1 |
 | **CPU** | Apple Silicon or Intel (one universal app) | x86_64 or aarch64 |
@@ -33,7 +33,7 @@ Onyx updates itself. When a new version is out, you will see an **Onyx update av
 
 ---
 
-## 🐧 Linux (beta)
+## 🐧 Linux
 
 ### AppImage (any distribution)
 
@@ -63,8 +63,8 @@ Account tokens are stored in your system keyring through the Secret Service API 
 
 The AppImage and `.deb` builds update themselves from inside the app.
 
-> [!IMPORTANT]
-> The Linux version is a **beta**. Some features may not work on every distribution, desktop or GPU yet. Please [report problems](https://github.com/deeppacketdev-hub/onyx-launcher/issues) with your distribution name and desktop environment.
+> [!TIP]
+> Something doesn't work on your system? [Report the problem](https://github.com/deeppacketdev-hub/onyx-launcher/issues) with your distribution name and desktop environment.
 
 ---
 

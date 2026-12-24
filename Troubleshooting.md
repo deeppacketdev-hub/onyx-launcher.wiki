@@ -18,6 +18,13 @@ Onyx is not notarized by Apple yet. Open it once, then go to **System Settings >
 
 ## Launching and crashes
 
+### "The game could not start"
+This is the **Crash Doctor**. When mods stop the game from starting, it shows what went wrong and how to fix it: install a missing dependency or replace a wrong version.
+
+- **Fix and play** applies the fixes and starts the game again.
+- **Fix only** applies them without starting the game.
+- **Show log** opens the game log.
+
 ### "Game crashed (exit code ...)"
 1. Turn on **Show Console on Launch** in Settings and launch again to see what happens.
 2. Open the instance's `.minecraft/crash-reports` folder and `logs/latest.log` (right-click the instance > **Open Folder**).
@@ -68,7 +75,7 @@ Onyx couldn't download authlib-injector from GitHub. Check your connection and c
 - Make sure the skin is applied to the account you are playing with.
 
 ### My Ely.by skin doesn't change
-Ely.by skins are set on the Ely.by website, not in Onyx. Use **Skin Catalog** or **Open Ely.by Cabinet**.
+Ely.by limits how often a skin can change: wait a minute and try again. If Onyx asks you to, sign in to the Ely.by account again. You can also set the skin on the Ely.by website.
 
 ---
 
@@ -125,7 +132,7 @@ Use **Settings > Storage > Clear Cache**. It removes downloaded game files, libr
 
 ## Reporting a bug
 
-[Open an issue](https://github.com/deeppacketdev-hub/onyx-launcher/issues/new) and include:
+Open **Support** in the sidebar and send a bug report: you get the reply right there. Or [open an issue](https://github.com/deeppacketdev-hub/onyx-launcher/issues/new). Please include:
 
 1. Your Onyx version (**Settings > About**) and your system (macOS version, or Linux distribution and desktop).
 2. What you did, what you expected and what happened.

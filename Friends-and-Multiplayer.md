@@ -24,11 +24,11 @@ Don't want to be seen? Switch to **Invisible**.
 
 1. Start a singleplayer world.
 2. Press **Esc** and choose **Open to LAN**.
-3. Onyx notices it automatically and your friends get a **Join** button.
+3. Onyx notices it automatically and your friends get a **Join World** button.
 
 ## Joining a friend
 
-1. Click **Join** next to your friend.
+1. Click **Join World** next to your friend.
 2. Pick the instance to play with. Onyx launches the game and puts you into the world.
 
 If your game is already running, the world appears under **Multiplayer > LAN worlds**.

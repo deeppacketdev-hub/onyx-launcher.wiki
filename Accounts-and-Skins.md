@@ -1,4 +1,4 @@
-# 👤 Accounts and Skins
+# 👤 Accounts and Wardrobe
 
 Onyx supports three kinds of accounts. You can add as many as you like and switch between them from the account menu in the top-right corner.
 
@@ -8,7 +8,7 @@ Onyx supports three kinds of accounts. You can add as many as you like and switc
 | Official servers that need a licence (Hypixel and others) | ✅ | | |
 | Servers that allow non-licensed players | ✅ | ✅ | ✅ |
 | Singleplayer and LAN | ✅ | ✅ | ✅ |
-| Skins in game | Your official skin | Set on ely.by | From the Onyx skin library |
+| Skins in game | Your official skin | Your Ely.by skin | From the Onyx skin library |
 
 ## Microsoft
 
@@ -25,7 +25,7 @@ The account must own **Minecraft: Java Edition** and have an Xbox profile. See [
 1. Choose **Add Ely.by Account** and sign in with your Ely.by login.
 2. On launch, Onyx loads the Ely.by skin engine (authlib-injector) for you. It works on vanilla and on every mod loader, no mod needed.
 
-Ely.by skins are set on the Ely.by website: use **Skin Catalog** or **Open Ely.by Cabinet** in Onyx.
+You can change your Ely.by skin in the [Wardrobe](#-wardrobe) or on the Ely.by website.
 
 ## Offline
 
@@ -37,18 +37,32 @@ Sign-in tokens are kept in the **macOS Keychain** or the **Linux keyring**, neve
 
 ---
 
-## 🎨 Skins
+## 👕 Wardrobe
 
-<img src="https://raw.githubusercontent.com/deeppacketdev-hub/onyx-launcher/main/screenshots/macos/skins.webp" width="820" alt="Skin browser" />
+The **Wardrobe** replaces the old **Skins** section. Your library is on one side and your character is on a 3D stage on the other: drag to turn it, double-click to reset the view. Every change saves right away.
 
-The **Skins** section lets you:
+<img src="https://raw.githubusercontent.com/deeppacketdev-hub/onyx-launcher/main/screenshots/macos/skins.webp" width="820" alt="Skins in the Wardrobe" />
 
-- **Browse** a large collection of skins and preview each one in **3D**.
-- **Search** by nickname, UUID or keyword.
-- **Download skin** to save it to **My Library**.
-- **Import Skin** from a PNG file, or drag a PNG onto the window.
-- **Fetch my skin** to grab the skin bound to a licensed nickname.
-- **Apply Skin** to your active offline account, or **Reset skin** to go back to the default.
+### Skins
+
+Click **Add** to add a skin by nickname, UUID or PNG file, then click a skin to wear it. **Arms** switches between **Classic** and **Slim**.
+
+| Account | Where the skin changes |
+|---|---|
+| **Microsoft** | In your official Minecraft profile, so every player sees it. On a server, rejoin to show the new skin |
+| **Ely.by** | In your Ely.by profile |
+| **Offline** | In Onyx. See [Offline skins in game](#offline-skins-in-game) |
+
+Capes from your Microsoft account are in **Accessories > Capes**. The one you pick is switched on in your Minecraft profile.
+
+### Accessories and looks
+
+<img src="https://raw.githubusercontent.com/deeppacketdev-hub/onyx-launcher/main/screenshots/macos/wardrobe.webp" width="820" alt="Trying on a set in the Wardrobe" />
+
+- **Accessories** has tabs for **Looks**, **Head**, **Clothing**, **Back**, **Capes** and **Badges**.
+- In **Looks**, click a set to try it on, then **Wear all** to put it on. **None** takes everything off.
+- Accessories belong to your Onyx account, the same one you use for [Friends](Friends-and-Multiplayer). Sign in once to use them.
+- In game they are shown by our mod, [Onyx Facets](https://github.com/deeppacketdev-hub/onyx-facets-releases). Onyx installs it for you.
 
 ### Offline skins in game
 

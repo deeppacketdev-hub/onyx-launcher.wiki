@@ -55,4 +55,4 @@ Have a `.jar` or `.zip` from somewhere else? Right-click the instance and choose
 
 ---
 
-**Next:** [👤 Accounts and Skins](Accounts-and-Skins)
+**Next:** [👤 Accounts and Wardrobe](Accounts-and-Skins)
